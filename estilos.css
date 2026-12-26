@@ -18,12 +18,12 @@ button { cursor: pointer; background: #edf3ff; color: #2154d1; border: none; fon
 button:hover { filter: brightness(.94); }
 .fila button { background: transparent; color: #687790; font-size: 22px; padding: 5px; }
 .fila b { display: block; line-height: 43px; color: #172441; overflow-wrap: anywhere; }
-aside { background: #152956; color: white; }
-aside label { color: #e0e9ff; font-size: 15px; margin: 14px 0; }
-aside input { width: 85px; margin: 0; text-align: right; }
-.total { border-top: 1px solid #42557a; padding: 22px 0; margin-top: 24px; }
+aside { background: #9aedae; color: #a00000; }
+aside label { color: inherit; font-size: 15px; margin: 14px 0; }
+aside input { color: inherit; width: 85px; margin: 0; text-align: right; }
+.total { border-top: 1px solid #50ad6c; padding: 22px 0; margin-top: 24px; }
 output { display: block; font-weight: 700; font-size: 32px; overflow-wrap: anywhere; }
-aside button { background: #3465ee; color: white; width: 100%; padding: 14px; }
+aside button { background: white; color: inherit; width: 100%; padding: 14px; }
 span { display: none; }
 @media (max-width: 1100px), print {
   form { display: block; }
