@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cotizador comercial · Pliego</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="#2858de" d="M2 8 20 1v21L2 29z"/>
+      <path fill="#86adff" d="M12 10 30 3v21l-18 7z"/>
+      <path fill="#153799" d="M12 10 20 7v15l-8 3z"/>
+    </svg>Pliego</strong>
+    <button id="reiniciar">↺ &nbsp; Restaurar ejemplo</button>
+  </header>
+  <main>
+    <h1>Cotizador comercial</h1>
+    <form>
+      <div>
+        <section>
+          <h2>Datos de la cotización</h2>
+          <div class="datos">
+            <label>Cliente<input required value="Estudio Naranja"></label>
+            <label>Folio<input required value="COT-001"></label>
+            <label>Fecha<input id="fecha" required type="date"></label>
+          </div>
+        </section>
+        <section>
+          <h2>Conceptos</h2>
+          <div id="lista"></div>
+          <button type="button" id="agregar">＋ &nbsp; Agregar concepto</button>
+        </section>
+      </div>
+      <aside>
+        <h2>Resumen</h2>
+        <p>Subtotal <b id="subtotal"></b></p>
+        <label>Descuento (%) <input id="descuento" type="number" min="0" max="100" step="0.01" value="0" required></label>
+        <label>IVA (%) <input id="iva" type="number" min="0" max="100" step="0.01" value="16" required></label>
+        <div class="total">Total en MXN<output aria-live="polite"></output></div>
+        <button type="submit">Imprimir o guardar PDF</button>
+      </aside>
+    </form>
+  </main>
+  <template>
+    <div class="fila">
+      <label>Descripción<input required maxlength="80"></label>
+      <label>Cant.<input type="number" min="1" max="9999" required></label>
+      <label>Precio unitario<input type="number" min="0" max="9999999" step="0.01" required></label>
+      <div>Importe<b></b></div>
+      <button type="button" aria-label="Eliminar concepto">×</button>
+    </div>
+  </template>
+</body>
+</html>
